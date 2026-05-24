@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"D:\\\\dev\\\\251022 건조기-netlify.ver2_시군구코드수동입력\" -Recurse -File)",
+      "Bash(Select-Object FullName)",
+      "Bash(Sort-Object FullName)",
+      "Bash(npm create *)",
+      "Bash(npx create-vite@latest *)",
+      "PowerShell(Move-Item *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(vercel --version)",
+      "Bash(vercel whoami *)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
